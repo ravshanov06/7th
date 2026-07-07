@@ -166,7 +166,7 @@
 
     <script>
         const QUIZ_DATA = [
-            { q: "Quyidagilardan qaysilari R da metrik fazo bo'ladi? ρ₂=arctg|x-y|, ρ₃=√|x-y|", opts: ["ρ₂, ρ₃", "ρ₂", "ρ₃", "ρ₁=sin²(x-y)"], correct: 0 },
+            { q: "Quyidagilardan qaysilari R da metrik fazo bo'ladi? ρ₂=arctg|x-y|, ρ₃=√|x-y|", opts: ["ρ₂, ρ₃", "ρ₂", "ρ₃", "ρ₁"], correct: 0 },
             { q: "(1;4) to'plamning o'lchovi?", opts: ["3", "1", "2", "0"], correct: 0 },
             { q: "(2;6)∪(6;9) to'plamning o'lchovi?", opts: ["7", "1", "2", "5"], correct: 0 },
             { q: "Bo'sh to'plamning o'lchovi?", opts: ["0", "1", "2", "3"], correct: 0 },
@@ -199,7 +199,6 @@
             { q: "Riman funksiyasi qiymatlar sohasi?", opts: ["{0,1,1/2,...,1/n}", "{0,1}", "R", "Z"], correct: 0 },
             { q: "M to'plam bilan natural sonlar to'plami o'rtasida biyektiv moslik o'rnatish mumkin bo'lsa, M qanday to'plam?", opts: ["Sanoqli", "Sanoqsiz", "Chekli", "Cheksiz"], correct: 0 },
             { q: "Sanoqli to'plamni aniqlang:", opts: ["Juft sonlar to'plami", "R", "Musbat haqiqiy sonlar", "Manfiy haqiqiy sonlar"], correct: 0 },
-            { q: "N natural sonlar to'plamida ρ(n,m)={0, n=m; 1, n≠m} desak, qaysi tasdiq to'g'ri?", opts: ["(N,ρ) to'la emas", "ρ metrika bo'ladi", "ρ metrik fazo emas", "To'g'ri javob yo'q"], correct: 0 },
             { q: "Sanoqsiz to'plamni aniqlang:", opts: ["Musbat haqiqiy sonlar to'plami", "Juft sonlar to'plami", "Toq sonlar to'plami", "Z"], correct: 0 },
             { q: "To'g'ri tasdiqni toping:", opts: ["[0;1] kesmadagi haqiqiy sonlar to'plami sanoqsizdir", "[0;1] kesmadagi haqiqiy sonlar to'plami sanoqlidir", "[0;1] kesmadagi haqiqiy sonlar to'plami cheklidir", "[0;1] kesmadagi haqiqiy sonlar to'plamining o'lchovi yo'q"], correct: 0 },
             { q: "Yakkalangan nuqtalar fazosiga misol:", opts: ["ρ(x,y)={0, x=y; 1, x≠y}", "ρ(x,y)=∛(x-y)", "ρ(x,y)=|x(b)-x(a)|+max|x'(t)|", "(-∞;∞)"], correct: 0 },
@@ -212,8 +211,8 @@
             { q: "C[0,1] da F(x)=∫₀¹ tx(t)dt funksionalning normasi?", opts: ["1/2", "2", "3", "1.5"], correct: 0 },
             { q: "Koshi-Bunyakovskiy tengsizligi umumiy ko'rinishi?", opts: ["|(x,y)| ≤ ||x||·||y||", "|(x,y)| ≥ ||x||·||y||", "|(x,y)| = ||x||·||y||", "|(x,y)| ≤ ||x||²·||y||²"], correct: 0 },
             { q: "Minkovskiy tengsizligi umumiy ko'rinishi?", opts: ["||x+y||_p ≤ ||x||_p + ||y||_p", "||x+y||_p ≥ ||x||_p + ||y||_p", "||x+y||_p = ||x||_p + ||y||_p", "||x+y||_p ≤ 2(||x||_p + ||y||_p)"], correct: 0 },
-            { q: "Uzluksiz funksiyalar fazosi C[a,b] da masofa qanday aniqlanadi?", opts: ["ρ(x,y)=max_{t∈[a,b]}|x(t)-y(t)|", "ρ(x,y)=∫|x(t)-y(t)|dt", "ρ(x,y)=√(∫|x(t)-y(t)|²dt)", "ρ(x,y)=|x(b)-x(a)|"], correct: 0 },
-            { q: "L₂[a,b] fazoda masofa qanday aniqlanadi?", opts: ["ρ(x,y)=√(∫|x(t)-y(t)|²dt)", "ρ(x,y)=max|x(t)-y(t)|", "ρ(x,y)=∫|x(t)-y(t)|dt", "ρ(x,y)=|x(b)-x(a)|"], correct: 0 },
+            { q: "Uzluksiz funksiyalar fazosi C[a,b] da masofa?", opts: ["ρ(x,y)=max_{t∈[a,b]}|x(t)-y(t)|", "ρ(x,y)=∫|x(t)-y(t)|dt", "ρ(x,y)=√(∫|x(t)-y(t)|²dt)", "ρ(x,y)=|x(b)-x(a)|"], correct: 0 },
+            { q: "L₂[a,b] fazoda masofa?", opts: ["ρ(x,y)=√(∫|x(t)-y(t)|²dt)", "ρ(x,y)=max|x(t)-y(t)|", "ρ(x,y)=∫|x(t)-y(t)|dt", "ρ(x,y)=|x(b)-x(a)|"], correct: 0 },
             { q: "Banach fazosi nima?", opts: ["To'la normalangan fazo", "To'la metrik fazo", "Normalangan fazo", "Metrik fazo"], correct: 0 },
             { q: "Gilbert fazosi nima?", opts: ["To'la evklid fazosi", "To'la normalangan fazo", "To'la metrik fazo", "To'la Banach fazosi"], correct: 0 }
         ];
